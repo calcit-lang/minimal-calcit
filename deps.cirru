@@ -1,4 +1,4 @@
 
-{} (:calcit-version |0.69.5)
+{} (:calcit-version |0.75.0)
   :version |0.1.3
   :dependencies $ {}
