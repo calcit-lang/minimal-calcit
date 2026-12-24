@@ -1,5 +1,7 @@
 ## Minimal Calcit
 
+[在 Calcit Viewer 中浏览源码](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/minimal-calcit)（基于本模板创建新仓库后，请将链接中的 `?repo=<owner>/<repo>` 更新为你自己的仓库路径）
+
 > This repo demonstrates a minimal Calcit project using the canonical
 > `calcit.cirru` source snapshot.
 
