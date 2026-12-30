@@ -18,7 +18,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v6.5.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
@@ -28,7 +28,7 @@ jobs:
           corepack enable
           corepack prepare yarn@4.18.0 --activate
 
-      - uses: calcit-lang/setup-calcit@v1.6.1
+      - uses: calcit-lang/setup-calcit@v1.7.0
         with:
           deps-file: deps.cirru
           tools: calcit,caps
